@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horizon Montessori School — a joyful place to learn and grow.">
+  <title>Horizon Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Horizon Montessori School home">
+        <span class="brand-symbols" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-name">HORIZON<small>Montessori School</small></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#classes">Our Classes</a>
+        <a href="#activities">Activities</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Enquire Now <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PART 2: HERO SECTION -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="tiny-crown" aria-hidden="true">⌑</span>
+        <p class="eyebrow">A happy place to learn</p>
+        <h1 id="hero-title">Where Children<br>Learn with <em class="yellow">Joy</em><br>and <em class="pink">Curiosity.</em></h1>
+        <p class="hero-description">A Montessori journey designed to nurture independence, creativity, and a lifelong love of learning.</p>
+        <div class="hero-actions">
+          <a class="button button-yellow" href="#contact">Admissions Enquire</a>
+          <a class="button button-white" href="#contact">Book a School Tour</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-classroom.jpg" alt="A young child exploring a classroom activity">
+        <span class="sun-rays" aria-hidden="true">✳</span>
+        <span class="rainbow" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+    </section>
+
+    <!-- PART 3: ABOUT SECTION -->
+    <section class="about container" id="about">
+      <div class="about-photo">
+        <img src="assets/about-child.jpg" alt="A happy child in a classroom">
+        <span class="heart" aria-hidden="true">♡</span>
+      </div>
+      <div class="about-copy">
+        <span class="section-pill">About Our School</span>
+        <h2>A Place to Grow and Belong</h2>
+        <p>At Horizon Montessori School, we believe every child is unique. Our nurturing environment helps children build confidence, develop new skills, and <a href="#classes">discover their talents.</a></p>
+        <a class="button button-yellow learn-button" href="#classes">Learn More <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- PART 4: CLASS PROGRAMS -->
+    <section class="programs container" id="classes" aria-label="Our class programs">
+      <a class="program-card toddler" href="#contact">
+        <span class="program-icon" aria-hidden="true">👶</span>
+        <h3>Toddler Program</h3><p>(1–2 Years)</p>
+      </a>
+      <a class="program-card nursery" href="#contact">
+        <span class="program-icon" aria-hidden="true">📚</span>
+        <h3>Nursery</h3><p>(2–3 Years)</p>
+      </a>
+      <a class="program-card kindergarten" href="#contact">
+        <span class="program-icon" aria-hidden="true">🎓</span>
+        <h3>Kindergarten</h3><p>(3–5 Years)</p>
+      </a>
+      <a class="program-card pre-kindergarten" href="#contact">
+        <span class="program-icon" aria-hidden="true">⭐</span>
+        <h3>Pre-Kindergarten</h3><p>(4–5 Years)</p>
+      </a>
+    </section>
+
+    <!-- PART 5: SIMPLE EXTRA SECTIONS FOR NAVIGATION -->
+    <section class="extra-sections container" id="activities">
+      <div><span class="section-pill">Explore & Create</span><h2>Little moments, big discoveries.</h2><p>Creative play, hands-on learning, music, stories, and activities that help every child shine.</p></div>
+      <div class="extra-card" id="teachers"><span>🌱</span><h3>Caring Teachers</h3><p>Patient guidance in a warm and welcoming environment.</p></div>
+      <div class="extra-card" id="gallery"><span>🎨</span><h3>Our Happy Days</h3><p>A place filled with color, creativity, and discovery.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div><a class="footer-brand" href="#home">HORIZON</a><p>Montessori School</p></div>
+      <div><h3>Get in touch</h3><p>We would love to meet your family.</p><a href="mailto:hello@horizonschool.example">hello@horizonschool.example</a></div>
+      <a class="button button-yellow" href="mailto:hello@horizonschool.example">Contact Us →</a>
+    </div>
+    <p class="copyright">© 2026 Horizon Montessori School. All rights reserved.</p>
+  </footer>
+
+  <!-- PART 9: WALKING MASCOT GUIDE -->
+  <aside class="mascot-guide" aria-label="Friendly website guide">
+    <div class="mascot-bubble" id="mascot-message" role="status">
+      Hi there! I'm Sunny. Let me show you around!
+    </div>
+    <button class="mascot-button" id="mascot-button" type="button"
+            aria-label="Ask Sunny for a website tour" title="Click Sunny for a little tour">
+      <picture class="mascot-art">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/sunny-rest.png">
+        <img src="assets/Sunny_Jump.svg" alt="" width="136" height="136">
+      </picture>
+    </button>
+  </aside>
+
+</body>
+</html>
